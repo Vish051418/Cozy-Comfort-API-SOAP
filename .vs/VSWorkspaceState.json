@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CozyComfort.API",
+    "\\CozyComfort.API\\Controllers",
+    "\\CozyComfort.API\\Data",
+    "\\CozyComfort.API\\Migrations",
+    "\\CozyComfort.API\\Properties",
+    "\\CozyComfort.WindowsFormsClient",
+    "\\CozyComfort.WindowsFormsClient\\Forms",
+    "\\CozyComfort.WindowsFormsClient\\Models",
+    "\\CozyComfort.WindowsFormsClient\\Services"
+  ],
+  "SelectedNode": "\\CozyComfort.WindowsFormsClient\\Services\\ServiceClient.cs",
+  "PreviewInSolutionExplorer": false
+}
